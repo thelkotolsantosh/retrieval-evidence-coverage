@@ -1,0 +1,4 @@
+[
+  {"id":"payment-terms","evidence":[[10,20],[30,40]],"retrieved":[[5,16],[14,22],[32,37]]},
+  {"id":"invoice-date","evidence":[[4,12]],"retrieved":[[0,8],[8,15]]}
+]
